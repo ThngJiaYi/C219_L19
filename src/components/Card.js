@@ -8,5 +8,9 @@ export default function Card({ card, onDelete, busy }) {
     - delete button calling onDelete with the card object
     - style as a card UI */
 
-  return <div></div>;
+
+
+  return <div>
+   <img src={card.image} alt={card.name}></img> 
+  </div>;
 }

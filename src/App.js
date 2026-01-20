@@ -13,6 +13,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/cards" element={<CardList />} />
+        <Route path="/cards/add" element={<AddCard />} />
+        <Route path="/cards/edit/:id" element={<EditCard />} /> 
         {/* TODO: Complete the routes */}
       </Routes>
     </BrowserRouter>
